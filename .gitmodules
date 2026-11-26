@@ -2,6 +2,9 @@
 	path = .registry
 	url = https://github.com/r-universe-org/cran-to-git
 	branch = HEAD
+[submodule "bayesintervals"]
+	path = bayesintervals
+	url = https://github.com/sanofi-public/bayesiansi.calculator
 [submodule "eVCGsampler"]
 	path = eVCGsampler
 	url = https://github.com/sanofi-public/evcgsampler
