@@ -11,3 +11,6 @@
 [submodule "ggcolonviz"]
 	path = ggcolonviz
 	url = https://github.com/sanofi-public/ggcolonviz
+[submodule "whatsnew"]
+	path = whatsnew
+	url = https://github.com/sanofi-public/whatsnew
